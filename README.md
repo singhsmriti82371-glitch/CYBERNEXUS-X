@@ -1,6 +1,6 @@
 # CYBERNEXUS X — Agentic AI for Cyber Patrolling & Digital Intelligence
 
-> **Live Website (Render):** `https://cybernexus-x.onrender.com` *(after connecting this repo on Render via `render.yaml` — update if Render assigns a custom suffix)*
+> **Live Website (Render):** [https://cybernexus-x-jv8z.onrender.com](https://cybernexus-x-jv8z.onrender.com) 
 
 > **One complaint. Multiple digital clues. A connected intelligence network.**
 
