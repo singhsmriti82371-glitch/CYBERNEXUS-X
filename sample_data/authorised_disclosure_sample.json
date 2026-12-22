@@ -1,0 +1,17 @@
+{
+  "access_basis": "AUTHORISED_DISCLOSURE",
+  "source_label": "Demo PSP Nodal Officer Return",
+  "related_complaint_id": "NCRP-2026-1020",
+  "notes": "Synthetic disclosure sample showing lawful ingestion.",
+  "indicators": [
+    {
+      "type": "UPI",
+      "value": "mulepool99@axl"
+    },
+    {
+      "type": "Phone",
+      "value": "+919911223344"
+    }
+  ],
+  "raw_content": "Synthetic return: UPI mulepool99@axl received pooled transfers originating from taskpay01@ybl."
+}

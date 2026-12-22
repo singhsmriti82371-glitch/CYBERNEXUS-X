@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #08111e;
+    color: #e2e8f0;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #1e3554 #08111e;
+  }
+  *::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  *::-webkit-scrollbar-track {
+    background: #08111e;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: #1e3554;
+    border-radius: 4px;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: #2a476e;
+  }
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(16, 32, 54, 0.72) 0%, rgba(11, 22, 38, 0.92) 100%);
+  border: 1px solid #1b2d48;
+  backdrop-filter: blur(8px);
+}
+
+.grid-backdrop {
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(14, 165, 233, 0.11), transparent 36%),
+    radial-gradient(circle at 82% 8%, rgba(99, 102, 241, 0.09), transparent 38%),
+    linear-gradient(to right, rgba(30, 53, 84, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 53, 84, 0.22) 1px, transparent 1px);
+  background-size: auto, auto, 44px 44px, 44px 44px;
+}
+
+/* React Flow polish for dark navy SOC canvas */
+.react-flow__controls {
+  background: #0d192b !important;
+  border: 1px solid #1e3554 !important;
+  border-radius: 10px !important;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5) !important;
+}
+.react-flow__controls-button {
+  background: #0d192b !important;
+  border-bottom: 1px solid #1e3554 !important;
+  fill: #94a3b8 !important;
+}
+.react-flow__controls-button:hover {
+  background: #152842 !important;
+  fill: #38bdf8 !important;
+}
+.react-flow__minimap {
+  background: #0b1626 !important;
+  border: 1px solid #1e3554 !important;
+  border-radius: 10px !important;
+}
+.react-flow__attribution {
+  display: none !important;
+}

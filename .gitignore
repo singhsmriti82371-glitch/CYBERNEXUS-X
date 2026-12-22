@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+frontend/node_modules/
+frontend/dist/
+backend/data/cybernexus.db
+backend/data/cybernexus.db-wal
+backend/data/cybernexus.db-shm
+backend/data/evidence/
+backend/data/exports/
+*.log
