@@ -53,3 +53,11 @@ Compliance-first, locally deployable cybercrime investigation platform built in 
 6. **Reports & Notices** — 24-field consolidated CSV/XLSX/JSON exports, human verification override, Draft Section 79(3)(b) `DOCX`/`PDF` generator
 7. **Monitoring & Alerts** — All 11 drift vectors, re-check trigger, drift simulator demo, CSV/XLSX alert export
 8. **Rules & Audit** — No-code rule/category/weight/blacklist management (Approving Officer role) + immutable audit ledger
+
+
+## Project Deliverables
+- [Project Brief (PDF)](deliverables/CYBERNEXUS_X_Project_Brief.pdf)
+- [SIH Presentation Deck (PPTX)](deliverables/CYBERNEXUS_X_SIH_Presentation.pptx)
+
+## Deployment Mode Note
+Render runs the zero-cost **SQLite + NetworkX** dual-mode fallback so anyone can open the live dashboard immediately. `docker-compose.yml` is optional for self-hosting PostgreSQL + Neo4j + Ollama.
